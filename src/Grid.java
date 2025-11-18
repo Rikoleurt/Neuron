@@ -1,4 +1,5 @@
-import javafx.scene.image.*;
+import javafx.scene.image.Image;
+import javafx.scene.image.PixelReader;
 import javafx.scene.paint.Color;
 
 import java.util.ArrayList;
@@ -72,7 +73,7 @@ public class Grid {
                     value = 0;
                     values.add(value);
                 }
-                if(r > 0.9 && g > 0.9 && b > 0.9){
+                else if(r > 0.9 && g > 0.9 && b > 0.9){
                     value = 1;
                     values.add(value);
                 } else {
@@ -88,7 +89,8 @@ public class Grid {
     private String randomString() {
         String c = null;
         Random rand = new Random();
-        int r = rand.nextInt(0,3);
+        //int r = rand.nextInt(0,3);
+        int r = 0;
         System.out.println(r);
         if (r == 0) {
             c = "T";
